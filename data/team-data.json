@@ -1,0 +1,32 @@
+{
+  "teamMembers": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "department": "Computer Science",
+      "level": "300 Level",
+      "picture": "/images/team/john-doe.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "department": "Electrical Engineering",
+      "level": "400 Level",
+      "picture": "/images/team/jane-smith.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Mike Johnson",
+      "department": "Mathematics",
+      "level": "200 Level",
+      "picture": "/images/team/mike-johnson.jpg"
+    }
+  ],
+  "topResponder": {
+    "name": "Jane Smith",
+    "picture": "/images/team/jane-smith.jpg",
+    "week": "Week 3, 2024",
+    "streak": 2
+  }
+}
+
